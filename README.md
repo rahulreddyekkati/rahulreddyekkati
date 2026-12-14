@@ -31,4 +31,4 @@ MS in Computer Science, Texas A&M University-Corpus Christi (2025). Before that 
 ## Say hello
 
 I'm open to remote full-stack and backend roles.  
-[LinkedIn](https://www.linkedin.com/in/rahul-reddy-ekkati-7a72a438b/)
+[LinkedIn](https://www.linkedin.com/in/rahulreddyekkati/)
