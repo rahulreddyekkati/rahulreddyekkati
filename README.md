@@ -10,7 +10,7 @@ Full-stack engineer in Frisco, TX. I build mobile apps, web apps and the APIs be
 
 | Project | What it is | Stack |
 |---|---|---|
-| [RestoBack](https://github.com/rahulreddyekkati/menu.main) | QR-code restaurant ordering SaaS with a live kitchen board, subscription plans and Stripe, Razorpay and Square payments | React, TypeScript, Node, Express, Socket.io, PostgreSQL, Prisma |
+| [RestoBack](https://github.com/rahulreddyekkati/RestoBack) | QR-code restaurant ordering SaaS with a live kitchen board, subscription plans and Stripe and Razorpay payments | React, TypeScript, Node, Express, Socket.io, PostgreSQL, Prisma |
 | [Digital Wardrobe](https://github.com/rahulreddyekkati/Digital-Wardrobe-) | Upload and tag clothing items, built toward AI outfit suggestions (MS final project) | Django REST Framework, MongoDB, React |
 | [Crypto Prediction System](https://github.com/rahulreddyekkati/Cripto-Bot) | ML signals with calibrated probabilities and performance tracking (not financial advice). [Live demo](https://cripto-bot-hazel.vercel.app) | Node, Python, React |
 | [Priority Heap Scheduler](https://github.com/rahulreddyekkati/Priority-Heap-Scheduler) | Binary min-heap priority queue with a Flask page that visualizes it | Python, Flask |
